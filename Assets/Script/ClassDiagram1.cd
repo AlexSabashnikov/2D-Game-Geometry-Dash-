@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GameMode" Collapsed="true">
+    <Position X="5.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAyABAAAAAABIgEAAAAmAgBECJYAIABQAAACAAYAgw=</HashCode>
+      <FileName>Assets\Script\GameMode.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Cube" Collapsed="true">
+    <Position X="8.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAABAAIAIAAAIAAAABAIAABQgJBCEQAAAA=</HashCode>
+      <FileName>Assets\Script\Cube.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Ball" Collapsed="true">
+    <Position X="3.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAgAABAAQAIQAAIAAAABAIAAAQgBBCAAAAAA=</HashCode>
+      <FileName>Assets\Script\Ball.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Assets.Script.Ship" Collapsed="true">
+    <Position X="7" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAhAABAAMAIAAAIAAAABAIAABQALBCESAAAA=</HashCode>
+      <FileName>Assets\Script\Ship.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Assets.Script.Ufo" Collapsed="true">
+    <Position X="2" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAABAAMAIAAAIAAAABAIAABQAJBCEQAAAA=</HashCode>
+      <FileName>Assets\Script\Ufo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameController" Collapsed="true">
+    <Position X="5.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CK4AgCCAQSACAAAwAASICAAhAEZBMARDhIAgSAAQAAg=</HashCode>
+      <FileName>Assets\Script\GameController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

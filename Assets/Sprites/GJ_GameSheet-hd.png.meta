@@ -1,0 +1,5303 @@
+fileFormatVersion: 2
+guid: 881faeaf01bcbb6488d3ba1288a0b770
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2038
+        width: 122
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db4906f3fce12644ea74a3901ea9c6c1
+      internalID: -1029582767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1886
+        width: 1195
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19666eaac9b13af4c90fd060218b084f
+      internalID: -1710782833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_2
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 2035
+        width: 77
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4875b3975609443919251a858279b3
+      internalID: 19611556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_3
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 2035
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec9d31d2f3e13dc41b78cb6ab8aaa4df
+      internalID: 1543154239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_4
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 2034
+        width: 69
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12a3a1ab702d3d04589894d184adccdd
+      internalID: 8214963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_5
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 2042
+        width: 12
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6ab801d05f3ba045babaa78d85437bd
+      internalID: 1034543485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_6
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 2034
+        width: 270
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d8945b74c6c508408c0afaffb35b64c
+      internalID: -1063260076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_7
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1944
+        width: 299
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4645fba2f9fc3314698829bd7732f210
+      internalID: 2006264498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_8
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 2033
+        width: 107
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4481c36f06679374b90c89cdc1bc5b7d
+      internalID: 1888056207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_9
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 2016
+        width: 80
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c45fc1d76afbb44099f38a81fa8beb8
+      internalID: 1461518851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2028
+        width: 62
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ef65999b8683f84e944d65f6dc9811c
+      internalID: 1407030092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_11
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 2022
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987bd64bffeb710408846f7a57d4a348
+      internalID: -1071163921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_12
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1982
+        width: 370
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04d13503526adfd489c05ed4d0793996
+      internalID: -827251352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_13
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 2022
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 613cafd2e22f5814eaefc9bbacecc00e
+      internalID: -1035948660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_14
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 2018
+        width: 57
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3fa0ef6baef9c429e0b816cbfc30c0
+      internalID: -1837097913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2012
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9eeedc2702b6948aa86ed2790a3514
+      internalID: 1968746559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_16
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 2022
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fa193a288447fb4e82df7663d73a668
+      internalID: -863006187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_17
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 2022
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2997d4e32b080b47bbd4ac60a40b8ea
+      internalID: 1815343147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_18
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 2000
+        width: 60
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f2f707ecf2914946a2d9750729dd899
+      internalID: -500975571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_19
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 2011
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bac227189fe8254e972d09b0c8252bf
+      internalID: 1250529264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_20
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2007
+        width: 74
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cea47a0150bd3b4997f5a1d461b094b
+      internalID: 900664397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_21
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 2002
+        width: 62
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e7bea2475f21b9449c76f7c70f7efb7
+      internalID: 1571207081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_22
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1996
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04c098d652f0f2459eb6ae27ab36bed
+      internalID: -480858164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_23
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 2000
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595fd29dd2589764d834461ba99b4c67
+      internalID: -517496681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1989
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c494fffe74ff248988e661de256ff8
+      internalID: -52989934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_25
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1989
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768f4a0e81281334ca942b1999a79c27
+      internalID: -155434122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_26
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 1966
+        width: 165
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70ae1b88ff57774981a2e499bd759db
+      internalID: 842041811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_27
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1987
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 022e24d516dbb7141943fcf14915024f
+      internalID: 1810137016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_28
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1984
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9220c29144908f04fa92b0fdd2cf8a30
+      internalID: -862908121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_29
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1992
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9b05935199a0d48919ea3e65dddb5d
+      internalID: -1820695170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_30
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 1975
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e06ec28f05cba7f419d6bc09cf8e2b9a
+      internalID: -261899441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_31
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1964
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97da9aa8563a26408480be01e23cf04
+      internalID: -1216393816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_32
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 1987
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ce5b42a01365746a70ac0a734b6368
+      internalID: 1588794634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_33
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1985
+        width: 31
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab537fcfee642344f9ab6ef084dea0ea
+      internalID: 600001823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1983
+        width: 33
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b788534d4bd940c4e926ad3e1e8dfc3a
+      internalID: 910881340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_35
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1924
+        width: 353
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c14fd4cddb24849af90049b4d50c72
+      internalID: 793729839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1864
+        width: 802
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 505208578ecfd384395add85c73e646a
+      internalID: -2074815438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_37
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1970
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c4b3becfd782d45ab132980ed41d4b
+      internalID: -391732262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_38
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 1964
+        width: 79
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f36fd98fce476419d0f25430138d52
+      internalID: 1517256244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_39
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 1964
+        width: 61
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a1f2e6788f93ce43a2227620759aed6
+      internalID: -728744359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_40
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 1962
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923ab1e39987e354796bf7f813139474
+      internalID: 500217406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_41
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1966
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cfff238fc1d44140a1d5023b73314d8
+      internalID: 709152239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_42
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1952
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6761500e09fcd2b48aab9edb182f43d4
+      internalID: 850429351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_43
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 1870
+        width: 406
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956717b9e30132d4d83040ed78d6a7c6
+      internalID: -2085934387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_44
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1949
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580d207b3e49bf64eb0c5325ddcd4ad6
+      internalID: 1000798569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_45
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1956
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124e9251efe8de345a9508eaf77a9f9e
+      internalID: -542186475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_46
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 1920
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2f2407fd2dc4a74d9c16e47cf682856
+      internalID: -759524087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_47
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 1896
+        width: 121
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8747b11e04cea3044a1a0d3d7c68316a
+      internalID: 2072750827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_48
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1884
+        width: 98
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a127f51b9b4ae724da833b15b20804f3
+      internalID: 1211430641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_49
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1852
+        width: 202
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 525dda5c4a787e141a088a0c612c8577
+      internalID: 196575670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_50
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1880
+        width: 84
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80cb59f6744a74c49ae27d7b20552696
+      internalID: -1524174400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_51
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1812
+        width: 391
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a962a9f3a2c2f0e44a54f453ec12732a
+      internalID: -32804926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_52
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 1904
+        width: 53
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169665ffd206d2d4b98f478482ab3031
+      internalID: -364908617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_53
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1896
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ca85002fe8049439fea7bedcd4f9df
+      internalID: -917985028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_54
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 1871
+        width: 124
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d08484a8d7fba5546953cd85f62acd6b
+      internalID: 1357517765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_55
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1878
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6348cca96a92fbd4cb3113151355d65a
+      internalID: 1695236485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_56
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1890
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4bf4744c3ede14f89c458ce6d5f4b0
+      internalID: 328016125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_57
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1894
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051c0b7b45ae19d428256146dbde0441
+      internalID: -1225450813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_58
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1876
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9553a21d1e74bef47a5f27ef31729113
+      internalID: -499294204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_59
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1860
+        width: 120
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a80a798c248c52428c092dab720368f
+      internalID: -2076588887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_60
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1874
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e219084cbcbc687468e73256318b0cd8
+      internalID: -1210913952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_61
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1874
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7144148ca650d44b8b854d594ad9f5
+      internalID: -988497077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_62
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1858
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4542b8271b549c44b88a6586bd8e8fae
+      internalID: 2061412329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_63
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1859
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea8c4ac56477e247a011d421060dfe1
+      internalID: 1297811586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_64
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1615
+        width: 1054
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb8178c9cc690d46a01420d2c2fe80b
+      internalID: 18525629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1678
+        width: 568
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e19f4eacd2b96e44d9042a6f79400ebb
+      internalID: 231822749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_66
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1774
+        width: 235
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23aa6dcd4657ea04fbd558c43cee5383
+      internalID: -1785437482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_67
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1807
+        width: 139
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1cc998c73adeb4d84e6103f1ecd5b0
+      internalID: 523921395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_68
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1834
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a551d4613ac62a47bf35a033b5f4abc
+      internalID: -779946324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_69
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1844
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 898c32a1c273994458d2dd8ea4bd6854
+      internalID: 1279090375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_70
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1823
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67873c8ff175b1e43a76a1dc6354c744
+      internalID: -627457088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_71
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1844
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715a84b960436fe4495459ed1f0da26a
+      internalID: 1009216328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_72
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1836
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7852fbfd6d7cda4eb9bf82bd714212e
+      internalID: 807025071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_73
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1832
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae42d1a5592b27b45a71cb48a497efa4
+      internalID: -1745758436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_74
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1832
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae9db70cb9d68ad4191bd8b806b06899
+      internalID: -1253904444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_75
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1800
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 221323858c6a64141b00ed360227bf69
+      internalID: -82628705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_76
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1831
+        width: 50
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b6a587afd3707449133c911a2cb2cf
+      internalID: -1309006733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_77
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1804
+        width: 65
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ad30cd5b6e83e478411e5ff025d5b5
+      internalID: 1998573040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_78
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1674
+        width: 250
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03cb91f42f3f6ca4a84812de0c4eb54b
+      internalID: 1641089552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_79
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 1672
+        width: 259
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a283d755407c4f4991ff16ff8fdf74c
+      internalID: 2073904956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_80
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1742
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33cdf9ac51b407d4fba8859cafaf164e
+      internalID: -1233854949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_81
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1674
+        width: 230
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e9b6ece622c5d4297a0db1d6638eee
+      internalID: 1727666694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_82
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1671
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2581ef8e9d7963944a0008a3e7b8cd16
+      internalID: 819814697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_83
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1667
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ab8793b5d245545815a16842a4b312
+      internalID: 1368772321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_84
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1670
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff29307cf2b65240919e74e94c5e63c
+      internalID: -299449323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_85
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 1684
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e08ca7e6d18fec74a91c3abe6db56180
+      internalID: 1728724071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1606
+        width: 122
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a294670e45854c42822c85d5e8c1588
+      internalID: -1169067295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_87
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1564
+        width: 155
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 890a8f0b943994d46849e777ea6e1178
+      internalID: -1435523375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_88
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1644
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80dd9252212c2764aa739d4b8f4994f1
+      internalID: -557000128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_89
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1642
+        width: 83
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e5ac52aef3e4c84f81fa33c882d6424
+      internalID: -10008152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_90
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1640
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9ec08b5d6d3eb48b9bfa6387013494
+      internalID: -2002273022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_91
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1642
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8021056438179cd42a79c80cafdc2de9
+      internalID: 49250323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_92
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1636
+        width: 459
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d85d55fb2149643a56873669ac0095
+      internalID: 168539137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_93
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 1632
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7005989aaf822048859333517e0eeeb
+      internalID: -602210379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_94
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1528
+        width: 273
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f7c5791aedc3b74f82bfa86726fe14c
+      internalID: 778519108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_95
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1544
+        width: 141
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79468f074153d8340b15ca10873fadd9
+      internalID: 975536863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_96
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1498
+        width: 455
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4962673b1528444c9458dc2f5eeffc9
+      internalID: -2038477823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_97
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1610
+        width: 226
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d161ee265faa2d8459efe0e83ec5b531
+      internalID: -72649450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_98
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1612
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a2ad62d05467ea40b68a16c19706fd7
+      internalID: 527049080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_99
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 1612
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c9ee6d033af9a489ccbe38d0f7eab1
+      internalID: 1237948932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_100
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1474
+        width: 630
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89bcd527f1c853747a11961ed52ca02d
+      internalID: 853961201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_101
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1626
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ce6ebadf97b2049a0a23cab8d8b36d
+      internalID: -684206643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_102
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1602
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b90f4d1df3b9fd24c8785502b16716d5
+      internalID: 553770343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_103
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1598
+        width: 104
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 458ce5ee856bb784c9d94283f7ea9b3a
+      internalID: 1408456783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_104
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1556
+        width: 216
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4db74a4c1851cd49b3096eb498f7ecd
+      internalID: 1284261666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_105
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 1574
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29beb73a8f1fef48b1153b703f62baf
+      internalID: -324146178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_106
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1608
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41afbf6af63aa1547aa1fab0545aca14
+      internalID: -458275347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_107
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1567
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9bf231af914de4889392cd5c8ab593
+      internalID: -1512324199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_108
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1567
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be259d0a85b40f41ba0a9240219a385
+      internalID: -1246773249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_109
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1558
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301186da6ac8bfc4db706c73e0c15c83
+      internalID: -1738412162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_110
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1588
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62861dc135286294682c1d471521ad2f
+      internalID: 1148527554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_111
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1552
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33465373792b54f4ea65d53d727bc1f2
+      internalID: 833638257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_112
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1572
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6412bc1d32ee21b4ba6011ab26b78ca6
+      internalID: 1683111960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_113
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 1442
+        width: 211
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c81b35124b8ba445b6ece200a1d9a30
+      internalID: -171457018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_114
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 1571
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8a7525b1a957a479c4f8de39fa2571
+      internalID: 433541215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_115
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 1568
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09e707f9beae2fb4180e9be0fd7f9639
+      internalID: -549510983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1522
+        width: 84
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e4ba9937076b94b81912c5fa469d29
+      internalID: 1018675018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_117
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1539
+        width: 38
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e94634f3ffabeee47949a1eee75caefb
+      internalID: -735610764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_118
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1533
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea7498542d9f32f4e809ee3b8e39af97
+      internalID: 149496986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_119
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1539
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9b77f03f4b43c448b7868fea8ace6f
+      internalID: -1671880969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_120
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1533
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e92100f91ec604db439a5e8b0bc796
+      internalID: 1629733221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_121
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1539
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c1e70c449b9524c844e823c31f2e2e
+      internalID: 896218896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_122
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1508
+        width: 49
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50e78331b82cbb4cb1d2df110578636
+      internalID: -1332534198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_123
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1526
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4c883d87c782f242b97aa32551a3e19
+      internalID: 2001739463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_124
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1523
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 180b2874e3cd50c4bbaa5d542b5f242d
+      internalID: -3257842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_125
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1523
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf0fda529ca75749a47e105244c4d45
+      internalID: -919574956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_126
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 1542
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1432f51252fefa43a13e28763e4e8f2
+      internalID: 393001079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_127
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 1444
+        width: 334
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9663984ed394af4a9e82ff30add377d
+      internalID: 1055782382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_128
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 1532
+        width: 77
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3748349e33d5acd49bd889956b3c3677
+      internalID: 1495201023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_129
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1526
+        width: 84
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeefeb810b4678e49b0e77af2ebded45
+      internalID: -780648823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_130
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1481
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11bf332264e5324193fb0a96f89873e
+      internalID: 1369558669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_131
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1512
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4321d20d66650424f93f345488343ece
+      internalID: 590137737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_132
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1512
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3016f6026f6d1e48a8951ef42d1af5b
+      internalID: -1504351044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_133
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1505
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce6585ab6a7169f4bba406f740ee33a9
+      internalID: 1607628433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_134
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1505
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f762dc896f264e4a853e076fd584d89
+      internalID: 1161825109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_135
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1456
+        width: 90
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d662eb0219a41e8458eed50b11ac3d50
+      internalID: 1864821384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_136
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1511
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157ceb01c55794846a4821b4e5aac09d
+      internalID: -1704135119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_137
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1505
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b29fb325429853a4e8d134556b951af8
+      internalID: -1821153221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_138
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1516
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a95d504f170a5144a27aa3c5823d79e
+      internalID: -2145651723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_139
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1502
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5eb35d626525a64d9f7dbb868ff7184
+      internalID: 1024596175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_140
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1511
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cbe5a65c4b016240b639ad403484aa4
+      internalID: -2126275228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_141
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1502
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c891b38dea146624dbec7450b2724fe2
+      internalID: 395155424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_142
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1498
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bada36aa95e032e4a8ba773bff5f3f43
+      internalID: 754097435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_143
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1498
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3f5ff55328be843bbd16215d6bdde0
+      internalID: 1666982983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_144
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1450
+        width: 101
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba9aa184e786084a8dcd41c7c69fda7
+      internalID: -450867113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_145
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 1492
+        width: 72
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 274dcede214252940af1183d475d6669
+      internalID: 888635404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_146
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1484
+        width: 89
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a50c394df9a5b478a7395a5fb50877
+      internalID: 1183236232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_147
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1420
+        width: 412
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7565d5526e4b12349a2247bf0d4a68e0
+      internalID: 2119151696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_148
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1477
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb4a1aa1afec644783938ef55676301
+      internalID: -1623480699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_149
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1502
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ac923683e22c2438d36c55c5db297b
+      internalID: -1263055274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_150
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1502
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95445de20a1e59845a7788683b9d0abd
+      internalID: -970337337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_151
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1486
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935e194437ab89649aea01b5c57211c4
+      internalID: 1592439191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_152
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1483
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba89bd104f08da14780e951646fcc435
+      internalID: 1411263068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_153
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1474
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e56c53b4187738249988f27a5545b140
+      internalID: -1101513777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_154
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1454
+        width: 78
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30bdcaecc7fed8645aa2297a8aef6989
+      internalID: 146400346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_155
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1470
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0acd409be024794d9fac24208b9d33e
+      internalID: 812024872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_156
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1452
+        width: 78
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 756655366da4cf14a96fbd6e308c71a2
+      internalID: 1941030564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_157
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1470
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e60404f7aa93424c9316b511fd447ad
+      internalID: 275762986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_158
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1312
+        width: 234
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e1ae75e5ea16b4ebdea5f7d850c3ab
+      internalID: 637490686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_159
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 1322
+        width: 265
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b842b41c5d8c6047a9a50288e8fdb0a
+      internalID: -1437710817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_160
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1306
+        width: 356
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5911095026f334e8368a272f27ccdc
+      internalID: -1960705740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_161
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1459
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba4d3cb1c66ccb42b27f3cc0c4428eb
+      internalID: -2111219396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_162
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1456
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfd2ebe0e485df847bbabfc6d780c7aa
+      internalID: -488566604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_163
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1452
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c60906ce115dd47a35966a2bd875fc
+      internalID: -758583614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_164
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 1452
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000929d30a3dce146a7f993be52d997e
+      internalID: -1818933872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_165
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1394
+        width: 112
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecb2e79f3513c8746a818e7c1841f063
+      internalID: 618146842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_166
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 1442
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306e89a97cfdd334e90b858a4b8cb7ba
+      internalID: 1812415698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_167
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1362
+        width: 296
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2103bc75d5b7f3b439a6d897f150b325
+      internalID: 796045415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_168
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1447
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c243b1287b69c4a82b182d786b71b9
+      internalID: -1345045367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_169
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1450
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd2446250b318a4f9f23140f64c29a6
+      internalID: -801192768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_170
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1272
+        width: 234
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b2f8089e5c0f54e9bbcdbf363a7932
+      internalID: 38690893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_171
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 1387
+        width: 105
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e28565d8f315a7f4da262b44a55ae485
+      internalID: 532375874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_172
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 1396
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82bfb13796f05f94490172ab22e53a2f
+      internalID: 2053598215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_173
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1427
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a322df7102bcbc428feb019fd8d16da
+      internalID: 101436335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_174
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1342
+        width: 176
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fce56f6c3f731a8448fa005d9a564222
+      internalID: -909114483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_175
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 1429
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34601ad4b49e05a4e92c324d706252cb
+      internalID: -1474347331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_176
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1349
+        width: 174
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84dfe130b1ca7a44f8863307000f7657
+      internalID: 127468088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_177
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1368
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e9e5b087447d654db03cb8739758d7f
+      internalID: 1607496292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_178
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1364
+        width: 107
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3721afec83411b4e957ac6c1803a6ca
+      internalID: 638127623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_179
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1245
+        width: 361
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f716b57ec291bc048a883df3cc51933c
+      internalID: -1912600973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_180
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 1348
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a15ffa744d669438aaab6c6be8fd51
+      internalID: 859446484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_181
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 1396
+        width: 57
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7acaf4684608798418f92af5d6807b66
+      internalID: 1523075719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_182
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1309
+        width: 134
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2487f6fc67df7934daf58c3e590bbbc9
+      internalID: 468268104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_183
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1386
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cfb20cb1a3fe9346b25782abb33f821
+      internalID: -1230363058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_184
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1368
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f9e75a061ec2a84ca9369578111f36b
+      internalID: 514313240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_185
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1293
+        width: 62
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb62207b6b79c94448ca03bf25f63c89
+      internalID: 1213278892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_186
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1340
+        width: 114
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98bace9c78e10bb44b243e17efe3a53a
+      internalID: 424160536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_187
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1338
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc54e84947d8b774ca6ff8071e310667
+      internalID: -1032526411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_188
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 1320
+        width: 136
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0470dc9353ad444c9fab1e1ac77e59c
+      internalID: -674205497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_189
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1322
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05409e5ee0eae8746a630d3af68f8d36
+      internalID: 66335695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_190
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1346
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e87a09d3eabd58048b2fcaee98ca7f14
+      internalID: 387571081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_191
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1334
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d0962c00d9dfa49a91b53ffc873549
+      internalID: 2119799222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_192
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 1293
+        width: 113
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 711023f3cfd28c14d8693d0d7db20848
+      internalID: -1424467719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_193
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1355
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8973cabcf02094aa49bf8f08fb3744
+      internalID: 1262717739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_194
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 1340
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0484a6b5c16f7f4c9e57dee9a9e10da
+      internalID: 310929135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_195
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1346
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d867e0e9c89f04fabce861a477aa70
+      internalID: 686879664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_196
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 322
+        width: 2046
+        height: 1016
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d50ae7383cd728247b152717bb9aa6ca
+      internalID: -716633734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_197
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1258
+        width: 254
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d0b43cb0dcdabe45aff21cc668d0e4f
+      internalID: 886046650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_198
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1316
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 018cecfed187e7c4f81102554dc9ea44
+      internalID: 1148079866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_199
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1290
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f714a1dcfa80e03498aa41a013d4f824
+      internalID: 1481020240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_200
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0488e93046eb20d4d880eaa6206c0647
+      internalID: 612625415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_201
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 298
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13058c24add5d564d84c4da193733130
+      internalID: -1254144953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_202
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 292
+        width: 100
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b1462e0f42fc4438467e5f16201e41
+      internalID: -173073744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_203
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 288
+        width: 158
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34be29921dd17d2429b6161dbcbccdac
+      internalID: -1386564873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_204
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 280
+        width: 96
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef042f62c5e6194ba67e5c695a7adba
+      internalID: 1524108886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_205
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 272
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4815195a92a7bf64d902dae5f2c22d46
+      internalID: 1253642171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_206
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 271
+        width: 234
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797aaae33590aa34d8ee07f16a83e7b2
+      internalID: 2057856951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_207
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 258
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a752efde07659c14b89644cc26cb01d2
+      internalID: 918373247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_208
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 258
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c14584c6bed5f46b765db1d3c983c3
+      internalID: 2128747608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_209
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 250
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924d097eeb0875644959eea319a04aba
+      internalID: 1548627438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_210
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 248
+        width: 301
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d859f486ced2b52439de7c2d73bc7f3e
+      internalID: -2079937187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_211
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 234
+        width: 262
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca8ad7da99015cf4689b6b9896d2cbac
+      internalID: 278390098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_212
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 226
+        width: 232
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e15f5570497f4ec479d906eed1de02ac
+      internalID: -1089418556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_213
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 319
+        width: 252
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83c8f439e2407f418202a36175989cd
+      internalID: -363919812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_214
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 316
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d5bba8bc90e5a14fbf0e55328324940
+      internalID: -1717373230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_215
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 231
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5020330a2e7c986488896234a68040fb
+      internalID: -1734441623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_216
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 299
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8360bbc394ec361439a639998382e045
+      internalID: 1326950606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_217
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 289
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1523294fcea7c5c41a84474e2feafe2a
+      internalID: -1760878818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_218
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 194
+        width: 139
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e67dca9d5afd0c49a1bccc6cc241fa8
+      internalID: -1231514966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_219
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 207
+        width: 29
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa3c9c3202b7804abf007710afebf34
+      internalID: -1381373350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_220
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 216
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2ad6332133d8e4b9e99d6184e0b81d
+      internalID: -624460247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_221
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8046c5fab3fca3f489e40e4374abc6c7
+      internalID: -1358304348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_222
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 166
+        width: 406
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 454b048588bb3364e94207a5d07194f4
+      internalID: -672358697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_223
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 259
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6573e7c28b579c40928d59a5bd4fbe1
+      internalID: 804311857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_224
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 268
+        width: 12
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2bc818b5502a3244a018a6220f32a1b
+      internalID: -695824470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_225
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 220
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7068216221f21e49b125f6f19fe377e
+      internalID: -340682382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_226
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 253
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaca56b94b6502e4c9d7934f5c374d0e
+      internalID: -893399969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_227
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 269
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d257535c2f32e4f99a17e3452b2dcc
+      internalID: -1779862440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_228
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 224
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f9c824298212cc48955125e933efc71
+      internalID: 1389886282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_229
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 156
+        width: 101
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7fd5e7b8bde0f409874690cc33833f
+      internalID: 130584846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_230
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 140
+        width: 322
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d290bb72141adb84189ceafb2d5c30e7
+      internalID: 1258815239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_231
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 141
+        width: 122
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb196cbcf8ba6446a6c8c929a3a430b
+      internalID: 510773768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_232
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 245
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf20bdef0368a64428a4b8fecc1c575e
+      internalID: 176949377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_233
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 122
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922671fbc09645a449433bd558a41fa8
+      internalID: -1404193896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_234
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 104
+        width: 378
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90dba1e268ae11544a23b6abcc001465
+      internalID: -115375077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GJ_GameSheet-hd_235
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 102
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b835abb9fdba5844a6b9caa02b68a4e
+      internalID: 678276797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      GJ_GameSheet-hd_0: -1029582767
+      GJ_GameSheet-hd_1: -1710782833
+      GJ_GameSheet-hd_10: 1407030092
+      GJ_GameSheet-hd_100: 853961201
+      GJ_GameSheet-hd_101: -684206643
+      GJ_GameSheet-hd_102: 553770343
+      GJ_GameSheet-hd_103: 1408456783
+      GJ_GameSheet-hd_104: 1284261666
+      GJ_GameSheet-hd_105: -324146178
+      GJ_GameSheet-hd_106: -458275347
+      GJ_GameSheet-hd_107: -1512324199
+      GJ_GameSheet-hd_108: -1246773249
+      GJ_GameSheet-hd_109: -1738412162
+      GJ_GameSheet-hd_11: -1071163921
+      GJ_GameSheet-hd_110: 1148527554
+      GJ_GameSheet-hd_111: 833638257
+      GJ_GameSheet-hd_112: 1683111960
+      GJ_GameSheet-hd_113: -171457018
+      GJ_GameSheet-hd_114: 433541215
+      GJ_GameSheet-hd_115: -549510983
+      GJ_GameSheet-hd_116: 1018675018
+      GJ_GameSheet-hd_117: -735610764
+      GJ_GameSheet-hd_118: 149496986
+      GJ_GameSheet-hd_119: -1671880969
+      GJ_GameSheet-hd_12: -827251352
+      GJ_GameSheet-hd_120: 1629733221
+      GJ_GameSheet-hd_121: 896218896
+      GJ_GameSheet-hd_122: -1332534198
+      GJ_GameSheet-hd_123: 2001739463
+      GJ_GameSheet-hd_124: -3257842
+      GJ_GameSheet-hd_125: -919574956
+      GJ_GameSheet-hd_126: 393001079
+      GJ_GameSheet-hd_127: 1055782382
+      GJ_GameSheet-hd_128: 1495201023
+      GJ_GameSheet-hd_129: -780648823
+      GJ_GameSheet-hd_13: -1035948660
+      GJ_GameSheet-hd_130: 1369558669
+      GJ_GameSheet-hd_131: 590137737
+      GJ_GameSheet-hd_132: -1504351044
+      GJ_GameSheet-hd_133: 1607628433
+      GJ_GameSheet-hd_134: 1161825109
+      GJ_GameSheet-hd_135: 1864821384
+      GJ_GameSheet-hd_136: -1704135119
+      GJ_GameSheet-hd_137: -1821153221
+      GJ_GameSheet-hd_138: -2145651723
+      GJ_GameSheet-hd_139: 1024596175
+      GJ_GameSheet-hd_14: -1837097913
+      GJ_GameSheet-hd_140: -2126275228
+      GJ_GameSheet-hd_141: 395155424
+      GJ_GameSheet-hd_142: 754097435
+      GJ_GameSheet-hd_143: 1666982983
+      GJ_GameSheet-hd_144: -450867113
+      GJ_GameSheet-hd_145: 888635404
+      GJ_GameSheet-hd_146: 1183236232
+      GJ_GameSheet-hd_147: 2119151696
+      GJ_GameSheet-hd_148: -1623480699
+      GJ_GameSheet-hd_149: -1263055274
+      GJ_GameSheet-hd_15: 1968746559
+      GJ_GameSheet-hd_150: -970337337
+      GJ_GameSheet-hd_151: 1592439191
+      GJ_GameSheet-hd_152: 1411263068
+      GJ_GameSheet-hd_153: -1101513777
+      GJ_GameSheet-hd_154: 146400346
+      GJ_GameSheet-hd_155: 812024872
+      GJ_GameSheet-hd_156: 1941030564
+      GJ_GameSheet-hd_157: 275762986
+      GJ_GameSheet-hd_158: 637490686
+      GJ_GameSheet-hd_159: -1437710817
+      GJ_GameSheet-hd_16: -863006187
+      GJ_GameSheet-hd_160: -1960705740
+      GJ_GameSheet-hd_161: -2111219396
+      GJ_GameSheet-hd_162: -488566604
+      GJ_GameSheet-hd_163: -758583614
+      GJ_GameSheet-hd_164: -1818933872
+      GJ_GameSheet-hd_165: 618146842
+      GJ_GameSheet-hd_166: 1812415698
+      GJ_GameSheet-hd_167: 796045415
+      GJ_GameSheet-hd_168: -1345045367
+      GJ_GameSheet-hd_169: -801192768
+      GJ_GameSheet-hd_17: 1815343147
+      GJ_GameSheet-hd_170: 38690893
+      GJ_GameSheet-hd_171: 532375874
+      GJ_GameSheet-hd_172: 2053598215
+      GJ_GameSheet-hd_173: 101436335
+      GJ_GameSheet-hd_174: -909114483
+      GJ_GameSheet-hd_175: -1474347331
+      GJ_GameSheet-hd_176: 127468088
+      GJ_GameSheet-hd_177: 1607496292
+      GJ_GameSheet-hd_178: 638127623
+      GJ_GameSheet-hd_179: -1912600973
+      GJ_GameSheet-hd_18: -500975571
+      GJ_GameSheet-hd_180: 859446484
+      GJ_GameSheet-hd_181: 1523075719
+      GJ_GameSheet-hd_182: 468268104
+      GJ_GameSheet-hd_183: -1230363058
+      GJ_GameSheet-hd_184: 514313240
+      GJ_GameSheet-hd_185: 1213278892
+      GJ_GameSheet-hd_186: 424160536
+      GJ_GameSheet-hd_187: -1032526411
+      GJ_GameSheet-hd_188: -674205497
+      GJ_GameSheet-hd_189: 66335695
+      GJ_GameSheet-hd_19: 1250529264
+      GJ_GameSheet-hd_190: 387571081
+      GJ_GameSheet-hd_191: 2119799222
+      GJ_GameSheet-hd_192: -1424467719
+      GJ_GameSheet-hd_193: 1262717739
+      GJ_GameSheet-hd_194: 310929135
+      GJ_GameSheet-hd_195: 686879664
+      GJ_GameSheet-hd_196: -716633734
+      GJ_GameSheet-hd_197: 886046650
+      GJ_GameSheet-hd_198: 1148079866
+      GJ_GameSheet-hd_199: 1481020240
+      GJ_GameSheet-hd_2: 19611556
+      GJ_GameSheet-hd_20: 900664397
+      GJ_GameSheet-hd_200: 612625415
+      GJ_GameSheet-hd_201: -1254144953
+      GJ_GameSheet-hd_202: -173073744
+      GJ_GameSheet-hd_203: -1386564873
+      GJ_GameSheet-hd_204: 1524108886
+      GJ_GameSheet-hd_205: 1253642171
+      GJ_GameSheet-hd_206: 2057856951
+      GJ_GameSheet-hd_207: 918373247
+      GJ_GameSheet-hd_208: 2128747608
+      GJ_GameSheet-hd_209: 1548627438
+      GJ_GameSheet-hd_21: 1571207081
+      GJ_GameSheet-hd_210: -2079937187
+      GJ_GameSheet-hd_211: 278390098
+      GJ_GameSheet-hd_212: -1089418556
+      GJ_GameSheet-hd_213: -363919812
+      GJ_GameSheet-hd_214: -1717373230
+      GJ_GameSheet-hd_215: -1734441623
+      GJ_GameSheet-hd_216: 1326950606
+      GJ_GameSheet-hd_217: -1760878818
+      GJ_GameSheet-hd_218: -1231514966
+      GJ_GameSheet-hd_219: -1381373350
+      GJ_GameSheet-hd_22: -480858164
+      GJ_GameSheet-hd_220: -624460247
+      GJ_GameSheet-hd_221: -1358304348
+      GJ_GameSheet-hd_222: -672358697
+      GJ_GameSheet-hd_223: 804311857
+      GJ_GameSheet-hd_224: -695824470
+      GJ_GameSheet-hd_225: -340682382
+      GJ_GameSheet-hd_226: -893399969
+      GJ_GameSheet-hd_227: -1779862440
+      GJ_GameSheet-hd_228: 1389886282
+      GJ_GameSheet-hd_229: 130584846
+      GJ_GameSheet-hd_23: -517496681
+      GJ_GameSheet-hd_230: 1258815239
+      GJ_GameSheet-hd_231: 510773768
+      GJ_GameSheet-hd_232: 176949377
+      GJ_GameSheet-hd_233: -1404193896
+      GJ_GameSheet-hd_234: -115375077
+      GJ_GameSheet-hd_235: 678276797
+      GJ_GameSheet-hd_24: -52989934
+      GJ_GameSheet-hd_25: -155434122
+      GJ_GameSheet-hd_26: 842041811
+      GJ_GameSheet-hd_27: 1810137016
+      GJ_GameSheet-hd_28: -862908121
+      GJ_GameSheet-hd_29: -1820695170
+      GJ_GameSheet-hd_3: 1543154239
+      GJ_GameSheet-hd_30: -261899441
+      GJ_GameSheet-hd_31: -1216393816
+      GJ_GameSheet-hd_32: 1588794634
+      GJ_GameSheet-hd_33: 600001823
+      GJ_GameSheet-hd_34: 910881340
+      GJ_GameSheet-hd_35: 793729839
+      GJ_GameSheet-hd_36: -2074815438
+      GJ_GameSheet-hd_37: -391732262
+      GJ_GameSheet-hd_38: 1517256244
+      GJ_GameSheet-hd_39: -728744359
+      GJ_GameSheet-hd_4: 8214963
+      GJ_GameSheet-hd_40: 500217406
+      GJ_GameSheet-hd_41: 709152239
+      GJ_GameSheet-hd_42: 850429351
+      GJ_GameSheet-hd_43: -2085934387
+      GJ_GameSheet-hd_44: 1000798569
+      GJ_GameSheet-hd_45: -542186475
+      GJ_GameSheet-hd_46: -759524087
+      GJ_GameSheet-hd_47: 2072750827
+      GJ_GameSheet-hd_48: 1211430641
+      GJ_GameSheet-hd_49: 196575670
+      GJ_GameSheet-hd_5: 1034543485
+      GJ_GameSheet-hd_50: -1524174400
+      GJ_GameSheet-hd_51: -32804926
+      GJ_GameSheet-hd_52: -364908617
+      GJ_GameSheet-hd_53: -917985028
+      GJ_GameSheet-hd_54: 1357517765
+      GJ_GameSheet-hd_55: 1695236485
+      GJ_GameSheet-hd_56: 328016125
+      GJ_GameSheet-hd_57: -1225450813
+      GJ_GameSheet-hd_58: -499294204
+      GJ_GameSheet-hd_59: -2076588887
+      GJ_GameSheet-hd_6: -1063260076
+      GJ_GameSheet-hd_60: -1210913952
+      GJ_GameSheet-hd_61: -988497077
+      GJ_GameSheet-hd_62: 2061412329
+      GJ_GameSheet-hd_63: 1297811586
+      GJ_GameSheet-hd_64: 18525629
+      GJ_GameSheet-hd_65: 231822749
+      GJ_GameSheet-hd_66: -1785437482
+      GJ_GameSheet-hd_67: 523921395
+      GJ_GameSheet-hd_68: -779946324
+      GJ_GameSheet-hd_69: 1279090375
+      GJ_GameSheet-hd_7: 2006264498
+      GJ_GameSheet-hd_70: -627457088
+      GJ_GameSheet-hd_71: 1009216328
+      GJ_GameSheet-hd_72: 807025071
+      GJ_GameSheet-hd_73: -1745758436
+      GJ_GameSheet-hd_74: -1253904444
+      GJ_GameSheet-hd_75: -82628705
+      GJ_GameSheet-hd_76: -1309006733
+      GJ_GameSheet-hd_77: 1998573040
+      GJ_GameSheet-hd_78: 1641089552
+      GJ_GameSheet-hd_79: 2073904956
+      GJ_GameSheet-hd_8: 1888056207
+      GJ_GameSheet-hd_80: -1233854949
+      GJ_GameSheet-hd_81: 1727666694
+      GJ_GameSheet-hd_82: 819814697
+      GJ_GameSheet-hd_83: 1368772321
+      GJ_GameSheet-hd_84: -299449323
+      GJ_GameSheet-hd_85: 1728724071
+      GJ_GameSheet-hd_86: -1169067295
+      GJ_GameSheet-hd_87: -1435523375
+      GJ_GameSheet-hd_88: -557000128
+      GJ_GameSheet-hd_89: -10008152
+      GJ_GameSheet-hd_9: 1461518851
+      GJ_GameSheet-hd_90: -2002273022
+      GJ_GameSheet-hd_91: 49250323
+      GJ_GameSheet-hd_92: 168539137
+      GJ_GameSheet-hd_93: -602210379
+      GJ_GameSheet-hd_94: 778519108
+      GJ_GameSheet-hd_95: 975536863
+      GJ_GameSheet-hd_96: -2038477823
+      GJ_GameSheet-hd_97: -72649450
+      GJ_GameSheet-hd_98: 527049080
+      GJ_GameSheet-hd_99: 1237948932
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
